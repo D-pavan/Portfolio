@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pavan Dussa | Software Engineer, Frontend Architecture, Full-Stack and AI Systems</title>
+  <meta name="description" content="Pavan Dussa is a software engineer at WaveMaker specializing in frontend architecture, full-stack development and AI systems with Angular, TypeScript, Java, Spring Boot, Python and LangGraph.">
+  <script>
+    // Apply the saved theme before the page paints, so it does not flash.
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch (e) { /* storage is blocked: stay on light */ }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top">Pavan Dussa</a>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#agents">AI engineering</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- INTRO -->
+    <section id="top" class="hero wrap">
+      <div class="hero-top">
+      <div class="hero-text">
+        <div class="person">
+          <!-- Photo: images/profile_img.jpg. If it is missing, the default images/profile_img1.jpg is shown. -->
+          <img src="images/profile_img.jpg" alt="Pavan Dussa" width="64" height="64" onerror="this.onerror=null; this.src='images/profile_img1.jpg';">
+          <p><strong>Pavan Dussa</strong><br>Development Engineer at WaveMaker<br>2+ years of professional experience</p>
+        </div>
+        <h1>Software engineer in frontend architecture, full-stack and AI systems.</h1>
+        <p class="lead">I am a software engineer specializing in frontend architecture, full-stack development, and AI-powered applications.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#experience">See my work</a>
+          <a class="btn" href="#contact">Contact me</a>
+        </div>
+      </div>
+
+      <aside class="glance" aria-label="At a glance">
+        <dl>
+          <div><dt>2+ years</dt><dd>Professional experience at WaveMaker</dd></div>
+          <div><dt>End to end</dt><dd>Owner of the AI Assistant frontend, from architecture to product integration</dd></div>
+          <div><dt>404</dt><dd>LeetCode problems solved, strongest in graphs and trees</dd></div>
+        </dl>
+        <ul class="chips" aria-label="Core stack">
+          <li>Angular</li><li>TypeScript</li><li>Python</li><li>LangGraph</li><li>AG-UI</li><li>Java</li><li>Spring Boot</li>
+        </ul>
+      </aside>
+      </div>
+
+      <!-- Animated illustration of the AI assistant workflow. The SVG lives here; script.js plays the workflow. -->
+      <figure class="replica">
+        <div class="replica-frame">
+<svg id="app" class="app" viewBox="0 0 1200 720" role="img" aria-labelledby="app-title" font-family='"Schibsted Grotesk", system-ui, sans-serif'>
+  <title id="app-title">Animated illustration of the AI assistant workflow I build: a developer types a request and chooses an agent, the agent calls tools and delegates to a sub-agent, then the developer opens a changed file, reviews the diff and applies the changes.</title>
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b7cf6"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+    <clipPath id="clip-app"><rect width="1200" height="720"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip-app)">
+  <rect width="1200" height="720" fill="#12141b"/>
+<rect width="240" height="720" fill="#0e1016"/><path d="M240.5 0v720" stroke="#2b3040"/><rect x="20" y="18" width="22" height="22" rx="6" fill="url(#lg)"/><path d="M31 23l1.6 4.4 4.4 1.6-4.4 1.6L31 35l-1.6-4.4L25 29l4.4-1.6z" fill="#fff"/><text x="52" y="34" font-size="14" fill="#e7e9f0" font-weight="600">Agent Chat</text><rect x="204" y="18" width="22" height="22" rx="6" fill="#222634" stroke="#2b3040"/><path d="M209 29h12M215 23v12" stroke="#e7e9f0" stroke-width="1.6"/><path d="M0 56.5h240" stroke="#2b3040"/><g id="sb-empty"><rect x="96" y="300" width="48" height="36" rx="8" fill="none" stroke="#6b7285" stroke-width="1.6"/><path d="M106 314h28M106 323h18" stroke="#6b7285" stroke-width="1.6"/><text x="120" y="370" font-size="13" fill="#c9cdd8" text-anchor="middle">No chats yet</text><text x="120" y="388" font-size="11.5" fill="#6b7285" text-anchor="middle">Start with a prompt.</text></g><g id="usage"><rect x="16" y="628" width="208" height="76" rx="10" fill="#1b1e28" stroke="#2b3040"/><text x="30" y="653" font-size="12" fill="#9097a8">Overall usage</text><text id="usage-amount" x="210" y="653" font-size="12.5" fill="#e7e9f0" text-anchor="end">$8.20 / $100</text><rect x="30" y="665" width="180" height="5" rx="2.5" fill="#222634"/><rect id="usage-bar" x="30" y="665" width="14.8" height="5" rx="2.5" fill="#8b7cf6"/><text id="usage-left" x="30" y="690" font-size="11" fill="#6b7285">8.2% used · $91.80 left</text></g><g id="sb-chat" class="off"><text x="20" y="88" font-size="11" fill="#6b7285" letter-spacing="1.2">TODAY</text><rect x="10" y="100" width="220" height="38" rx="8" fill="#222634"/><text x="24" y="124" font-size="13" fill="#e7e9f0">Add a dark theme to my app</text><circle id="sb-spin" class="spin" cx="212" cy="119" r="6" fill="none" stroke="#8b7cf6" stroke-width="2" stroke-dasharray="25 12"/></g>
+<rect x="241" width="959" height="56" fill="#161922"/><path d="M241 56.5h959" stroke="#2b3040"/><text x="264" y="33" font-size="14" fill="#e7e9f0" font-weight="500" id="title">New chat</text>
+<g id="welcome" class="scene">
+<rect x="698" y="160" width="44" height="44" rx="12" fill="url(#lg)"/><path d="M720 171l2.9 8.1 8.1 2.9-8.1 2.9L720 193l-2.9-8.1L709 182l8.1-2.9z" fill="#fff"/>
+<text x="720" y="252" font-size="26" fill="#f3f4f8" text-anchor="middle" font-weight="500">What should we build today?</text>
+<rect x="420" y="284" width="600" height="124" rx="14" fill="#1b1e28" stroke="#8b7cf6" stroke-width="1.5"/>
+<text x="442" y="320" font-size="16" fill="#6b7285" id="ph">Describe a change or ask a question...</text>
+<text x="442" y="320" font-size="16" fill="#e7e9f0" id="typed"></text>
+<rect id="caret" class="blink" x="442" y="305" width="1.6" height="20" fill="#e7e9f0"/>
+<circle cx="448" cy="384" r="11" fill="none" stroke="#9097a8" stroke-width="1.4"/><path d="M443 384h10M448 379v10" stroke="#9097a8" stroke-width="1.4"/>
+<g id="dd"><rect x="468" y="370" width="170" height="28" rx="14" fill="#222634" stroke="#2b3040"/><path d="M484 379l1.3 3.7 3.7 1.3-3.7 1.3L484 389l-1.3-3.7L479 384l3.7-1.3z" fill="#8b7cf6"/><text x="496" y="388" font-size="12" fill="#c9cdd8">General Assistant</text><path d="M618 382l4 4 4-4" fill="none" stroke="#9097a8" stroke-width="1.3"/></g>
+<circle cx="998" cy="384" r="13" fill="#8b7cf6"/><path d="M998 390v-12M993 383l5-5 5 5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="420" y="432" width="600" height="42" rx="10" fill="#161922" stroke="#8b7cf6"/><path d="M442 447l1.6 4.4 4.4 1.6-4.4 1.6L442 459l-1.6-4.4L436 453l4.4-1.6z" fill="#8b7cf6"/><text x="460" y="458" font-size="14" fill="#d6d9e2">Explain how routing works in this project</text>
+<rect x="420" y="484" width="600" height="42" rx="10" fill="#161922" stroke="#2b3040"/><path d="M442 499l1.6 4.4 4.4 1.6-4.4 1.6L442 511l-1.6-4.4L436 505l4.4-1.6z" fill="#6b7285"/><text x="460" y="510" font-size="14" fill="#d6d9e2">Add form validation to the sign-up page</text>
+<rect x="420" y="536" width="600" height="42" rx="10" fill="#161922" stroke="#2b3040"/><path d="M442 551l1.6 4.4 4.4 1.6-4.4 1.6L442 563l-1.6-4.4L436 557l4.4-1.6z" fill="#6b7285"/><text x="460" y="562" font-size="14" fill="#d6d9e2">Find components that are never used</text>
+<text x="720" y="620" font-size="13" fill="#9097a8" text-anchor="middle">Browse prompts  →</text>
+<g id="menu" class="off"><rect x="468" y="130" width="340" height="232" rx="10" fill="#161922" stroke="#2b3040"/><text x="484" y="156" font-size="11" fill="#6b7285" letter-spacing="1.2">AGENTS</text><rect id="hl" x="474" y="168" width="328" height="58" rx="8" fill="#222634"/>
+<path d="M496 183l1.8 5.2 5.2 1.8-5.2 1.8L496 197l-1.8-5.2L489 190l5.2-1.8z" fill="#8b7cf6"/><text x="514" y="194" font-size="14" fill="#e7e9f0" font-weight="500">General Assistant</text><text x="514" y="213" font-size="12" fill="#9097a8">Plans and makes changes across the project</text>
+<path d="M496 245l1.8 5.2 5.2 1.8-5.2 1.8L496 259l-1.8-5.2L489 252l5.2-1.8z" fill="#2dd4bf"/><text x="514" y="256" font-size="14" fill="#e7e9f0" font-weight="500">Design to Code</text><text x="514" y="275" font-size="12" fill="#9097a8">Turns a screenshot or mockup into UI code</text>
+<path d="M496 307l1.8 5.2 5.2 1.8-5.2 1.8L496 321l-1.8-5.2L489 314l5.2-1.8z" fill="#e0a43b"/><text x="514" y="318" font-size="14" fill="#e7e9f0" font-weight="500">Code Reviewer</text><text x="514" y="337" font-size="12" fill="#9097a8">Reviews changes and flags risky code</text>
+</g><g id="tip" class="off"><rect x="816" y="130" width="282" height="92" rx="10" fill="#161922" stroke="#2b3040"/><text x="832" y="156" font-size="11" fill="#c9cdd8" font-weight="600" letter-spacing="1">GENERAL ASSISTANT</text><text x="832" y="182" font-size="12.5" fill="#9097a8">Plans the work, calls tools and hands</text><text x="832" y="201" font-size="12.5" fill="#9097a8">tasks to specialist sub-agents.</text></g></g>
+<g id="chat" class="scene off">
+<rect x="744" y="80" width="236" height="44" rx="12" fill="#222634"/><text x="960" y="108" font-size="15" fill="#e7e9f0" text-anchor="end">Add a dark theme to my app</text>
+<g id="c-head" class="off"><path d="M470 158l2.1 5.9 5.9 2.1-5.9 2.1L470 174l-2.1-5.9L462 166l5.9-2.1z" fill="#8b7cf6"/><text x="486" y="171" font-size="15" fill="#e7e9f0" font-weight="600">Assistant</text><text x="564" y="171" font-size="13" fill="#9097a8" id="c-status">Thinking</text></g>
+<g id="c-plan" class="off"><text x="460" y="202" font-size="14" fill="#c9cdd8">I'll check the current styles, then hand the theme work to the UI agent.</text></g>
+<g id="c-tool1" class="off"><rect x="460" y="220" width="520" height="42" rx="8" fill="#1b1e28" stroke="#2b3040"/><path d="M476 236.0l6 5-6 5z" fill="#9097a8"/><text x="490" y="246.0" font-size="13.5" fill="#9097a8"><tspan id="c-verb1">Ran</tspan> <tspan fill="#e7e9f0" font-family="JetBrains Mono, monospace" font-size="13">read_file</tspan>  <tspan fill="#6b7285" font-family="JetBrains Mono, monospace" font-size="12">src/styles/theme.css</tspan></text><g id="c-done1" class="off"><circle cx="960" cy="241.0" r="8" fill="#3fb27f"/><path d="M956 241.0l2.6 2.6 5-5.4" fill="none" stroke="#fff" stroke-width="1.7"/></g><circle id="c-run1" class="spin" cx="960" cy="241.0" r="7" fill="none" stroke="#8b7cf6" stroke-width="2" stroke-dasharray="29 14"/></g>
+<g id="c-sub" class="off"><rect x="460" y="276" width="520" height="132" rx="8" fill="#1b1e28" stroke="#2b3040"/><rect x="474" y="290" width="20" height="20" rx="5" fill="#2dd4bf" fill-opacity=".18"/><path d="M484 294l1.6 4.4 4.4 1.6-4.4 1.6L484 306l-1.6-4.4L478 300l4.4-1.6z" fill="#2dd4bf"/><text x="504" y="305" font-size="14" fill="#e7e9f0" font-weight="600">UI agent</text><text x="568" y="305" font-size="12" fill="#6b7285">sub-agent</text><text x="940" y="305" font-size="12.5" fill="#9097a8" text-anchor="end" id="c-substatus">Running</text><circle id="c-subrun" class="spin" cx="960" cy="300" r="7" fill="none" stroke="#8b7cf6" stroke-width="2" stroke-dasharray="29 14"/><g id="c-subdone" class="off"><circle cx="960" cy="300" r="8" fill="#3fb27f"/><path d="M956 300l2.6 2.6 5-5.4" fill="none" stroke="#fff" stroke-width="1.7"/></g><path d="M484 318v80" stroke="#2b3040" stroke-width="2"/>
+<g class="c-subrow off"><text x="500" y="335" font-size="13" fill="#9097a8">Ran <tspan fill="#e7e9f0" font-family="JetBrains Mono, monospace" font-size="12.5">edit_file</tspan>  <tspan fill="#6b7285" font-family="JetBrains Mono, monospace" font-size="12">src/theme/dark.json</tspan></text><circle cx="960" cy="330" r="8" fill="#3fb27f"/><path d="M956 330l2.6 2.6 5-5.4" fill="none" stroke="#fff" stroke-width="1.7"/></g>
+<g class="c-subrow off"><text x="500" y="365" font-size="13" fill="#9097a8">Ran <tspan fill="#e7e9f0" font-family="JetBrains Mono, monospace" font-size="12.5">edit_file</tspan>  <tspan fill="#6b7285" font-family="JetBrains Mono, monospace" font-size="12">src/app/app.config.ts</tspan></text><circle cx="960" cy="360" r="8" fill="#3fb27f"/><path d="M956 360l2.6 2.6 5-5.4" fill="none" stroke="#fff" stroke-width="1.7"/></g>
+<g class="c-subrow off"><text x="500" y="395" font-size="12.5" fill="#6b7285">Returned 2 changed files to the Assistant</text></g></g>
+<g id="c-dots" class="off dots"><rect x="686" y="440" width="68" height="24" rx="12" fill="#222634"/><circle cx="706" cy="452" r="3" fill="#e7e9f0"/><circle cx="720" cy="452" r="3" fill="#e7e9f0"/><circle cx="734" cy="452" r="3" fill="#e7e9f0"/></g>
+<rect x="460" y="596" width="520" height="104" rx="14" fill="#1b1e28" stroke="#2b3040"/><text x="480" y="628" font-size="15" fill="#6b7285">Ask a follow-up...</text><circle cx="486" cy="674" r="11" fill="none" stroke="#9097a8" stroke-width="1.4"/><path d="M481 674h10M486 669v10" stroke="#9097a8" stroke-width="1.4"/><g><rect x="506" y="660" width="170" height="28" rx="14" fill="#222634" stroke="#2b3040"/><path d="M522 669l1.3 3.7 3.7 1.3-3.7 1.3L522 679l-1.3-3.7L517 674l3.7-1.3z" fill="#8b7cf6"/><text x="534" y="678" font-size="12" fill="#c9cdd8">General Assistant</text><path d="M656 672l4 4 4-4" fill="none" stroke="#9097a8" stroke-width="1.3"/></g><circle class="spin" cx="912" cy="674" r="9" fill="none" stroke="#8b7cf6" stroke-width="2" stroke-dasharray="38 18"/><circle cx="950" cy="674" r="13" fill="#e7e9f0"/><rect x="945" y="669" width="10" height="10" rx="2" fill="#12141b"/></g>
+<g id="review" class="scene off">
+<g id="col">
+<g class="r-line off"><circle cx="465" cy="83" r="2.6" fill="#9097a8"/><text x="478" y="88" font-size="14" fill="#c9cdd8"><tspan font-weight="600" fill="#e7e9f0">Dark theme:</tspan> added a dark palette with matching color</text></g>
+<g class="r-line off"><text x="478" y="112" font-size="14" fill="#c9cdd8">tokens, and the app now loads it from the config.</text></g>
+<g class="r-line off"><circle cx="465" cy="139" r="2.6" fill="#9097a8"/><text x="478" y="144" font-size="14" fill="#c9cdd8"><tspan font-weight="600" fill="#e7e9f0">Theme toggle:</tspan> I haven't added a switch yet. I can add</text></g>
+<g class="r-line off"><text x="478" y="168" font-size="14" fill="#c9cdd8">one to the header so users can change themes.</text></g>
+<g id="r-worked" class="off"><path d="M460 200h4l3-7 4 14 3-7h4" fill="none" stroke="#6b7285" stroke-width="1.3"/><text x="486" y="204" font-size="12" fill="#6b7285">Worked for 14s</text><path d="M460 222.5h520" stroke="#2b3040"/></g>
+<g id="r-sugg" class="off"><text x="460" y="252" font-size="13.5" fill="#9097a8">Suggested next steps</text>
+<rect x="460" y="264" width="520" height="38" rx="10" fill="#161922" stroke="#2b3040"/><path d="M480 277l1.6 4.4 4.4 1.6-4.4 1.6L480 289l-1.6-4.4L474 283l4.4-1.6z" fill="#6b7285"/><text x="498" y="288" font-size="13.5" fill="#d6d9e2">Add a theme toggle to the header</text>
+<rect x="460" y="310" width="520" height="38" rx="10" fill="#161922" stroke="#2b3040"/><path d="M480 323l1.6 4.4 4.4 1.6-4.4 1.6L480 335l-1.6-4.4L474 329l4.4-1.6z" fill="#6b7285"/><text x="498" y="334" font-size="13.5" fill="#d6d9e2">Follow the system color preference</text>
+</g>
+<g id="r-changes" class="off"><rect x="460" y="366" width="520" height="168" rx="10" fill="#1b1e28" stroke="#2b3040"/><text x="476" y="394" font-size="14" fill="#e7e9f0" font-weight="600">Changes</text><text x="544" y="394" font-size="13" fill="#9097a8">2 files</text><text x="596" y="394" font-size="13" fill="#3fb27f">+1</text><text x="620" y="394" font-size="13" fill="#e0a43b">~1</text><text x="476" y="432" font-size="13" fill="#c9cdd8">Preview</text><path d="M530 427l4 4 4-4z" fill="#9097a8"/><g id="apply"><rect id="apply-bg" x="728" y="412" width="118" height="30" rx="8" fill="#8b7cf6"/><text x="787" y="432" font-size="13" fill="#fff" text-anchor="middle" font-weight="500">Apply all</text></g><rect x="852" y="412" width="112" height="30" rx="8" fill="none" stroke="#2b3040"/><text x="908" y="432" font-size="13" fill="#c9cdd8" text-anchor="middle">Reject all</text><rect id="file1-hl" class="off" x="468" y="454" width="504" height="32" rx="6" fill="#222634"/><text x="478" y="475" font-size="15" fill="#3fb27f" font-weight="600">+</text><text x="496" y="475" font-size="13" fill="#e7e9f0" font-family="JetBrains Mono, monospace">dark.json</text><text x="580" y="475" font-size="12" fill="#6b7285">src/theme</text><text x="478" y="511" font-size="15" fill="#e0a43b" font-weight="600">~</text><text x="496" y="511" font-size="13" fill="#e7e9f0" font-family="JetBrains Mono, monospace">app.config.ts</text><text x="612" y="511" font-size="12" fill="#6b7285">src/app</text></g>
+<rect x="460" y="560" width="520" height="140" rx="14" fill="#1b1e28" stroke="#2b3040"/><text x="480" y="592" font-size="15" fill="#6b7285">Ask a follow-up...</text><circle cx="486" cy="672" r="11" fill="none" stroke="#9097a8" stroke-width="1.4"/><path d="M481 672h10M486 667v10" stroke="#9097a8" stroke-width="1.4"/><g><rect x="506" y="658" width="170" height="28" rx="14" fill="#222634" stroke="#2b3040"/><path d="M522 667l1.3 3.7 3.7 1.3-3.7 1.3L522 677l-1.3-3.7L517 672l3.7-1.3z" fill="#8b7cf6"/><text x="534" y="676" font-size="12" fill="#c9cdd8">General Assistant</text><path d="M656 670l4 4 4-4" fill="none" stroke="#9097a8" stroke-width="1.3"/></g><circle cx="912" cy="672" r="9" fill="none" stroke="#2b3040" stroke-width="2.4"/><path d="M912 663a9 9 0 0 1 5.3 1.7" fill="none" stroke="#8b7cf6" stroke-width="2.4"/><circle cx="950" cy="672" r="13" fill="#8b7cf6"/><path d="M950 678v-12M945 671l5-5 5 5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+<g id="r-ctx" class="off"><rect x="710" y="568" width="236" height="76" rx="10" fill="#161922" stroke="#2b3040"/><text x="726" y="592" font-size="13" fill="#e7e9f0" font-weight="500">Context window</text><text x="930" y="592" font-size="12" fill="#9097a8" text-anchor="end">9%</text><rect x="726" y="604" width="204" height="4" rx="2" fill="#222634"/><rect x="726" y="604" width="19" height="4" rx="2" fill="#8b7cf6"/><text x="726" y="630" font-size="11" fill="#9097a8">18k of 200k tokens used</text></g>
+</g>
+<g id="diff" class="off"><rect x="820" y="57" width="380" height="663" fill="#161922"/><path d="M820.5 57v663" stroke="#2b3040"/><text x="840" y="86" font-size="13.5" fill="#e7e9f0" font-weight="600" font-family="JetBrains Mono, monospace">dark.json</text><text x="928" y="86" font-size="12" fill="#3fb27f">new file</text><path d="M1170 76l9 9M1179 76l-9 9" stroke="#9097a8" stroke-width="1.5"/><path d="M820 102.5h380" stroke="#2b3040"/>
+<g class="d-row off"><rect x="821" y="112" width="379" height="22" fill="#173527"/><text x="852" y="127" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">1</text><text x="862" y="127" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="127" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">{</text></g>
+<g class="d-row off"><rect x="821" y="134" width="379" height="22" fill="#173527"/><text x="852" y="149" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">2</text><text x="862" y="149" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="149" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">  <tspan fill="#c4b5fd">&quot;name&quot;</tspan>: <tspan fill="#6ee7b7">&quot;dark&quot;</tspan>,</text></g>
+<g class="d-row off"><rect x="821" y="156" width="379" height="22" fill="#173527"/><text x="852" y="171" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">3</text><text x="862" y="171" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="171" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">  <tspan fill="#c4b5fd">&quot;colors&quot;</tspan>: {</text></g>
+<g class="d-row off"><rect x="821" y="178" width="379" height="22" fill="#173527"/><text x="852" y="193" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">4</text><text x="862" y="193" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="193" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">    <tspan fill="#c4b5fd">&quot;background&quot;</tspan>: <tspan fill="#6ee7b7">&quot;#0f1115&quot;</tspan>,</text></g>
+<g class="d-row off"><rect x="821" y="200" width="379" height="22" fill="#173527"/><text x="852" y="215" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">5</text><text x="862" y="215" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="215" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">    <tspan fill="#c4b5fd">&quot;surface&quot;</tspan>: <tspan fill="#6ee7b7">&quot;#181b22&quot;</tspan>,</text></g>
+<g class="d-row off"><rect x="821" y="222" width="379" height="22" fill="#173527"/><text x="852" y="237" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">6</text><text x="862" y="237" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="237" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">    <tspan fill="#c4b5fd">&quot;text&quot;</tspan>: <tspan fill="#6ee7b7">&quot;#e6e8ee&quot;</tspan>,</text></g>
+<g class="d-row off"><rect x="821" y="244" width="379" height="22" fill="#173527"/><text x="852" y="259" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">7</text><text x="862" y="259" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="259" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">    <tspan fill="#c4b5fd">&quot;muted&quot;</tspan>: <tspan fill="#6ee7b7">&quot;#9aa1b2&quot;</tspan>,</text></g>
+<g class="d-row off"><rect x="821" y="266" width="379" height="22" fill="#173527"/><text x="852" y="281" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">8</text><text x="862" y="281" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="281" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">    <tspan fill="#c4b5fd">&quot;accent&quot;</tspan>: <tspan fill="#6ee7b7">&quot;#8b7cf6&quot;</tspan></text></g>
+<g class="d-row off"><rect x="821" y="288" width="379" height="22" fill="#173527"/><text x="852" y="303" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">9</text><text x="862" y="303" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="303" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">  },</text></g>
+<g class="d-row off"><rect x="821" y="310" width="379" height="22" fill="#173527"/><text x="852" y="325" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">10</text><text x="862" y="325" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="325" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">  <tspan fill="#c4b5fd">&quot;radius&quot;</tspan>: 8</text></g>
+<g class="d-row off"><rect x="821" y="332" width="379" height="22" fill="#173527"/><text x="852" y="347" font-size="12" fill="#5f9e80" text-anchor="end" font-family="JetBrains Mono, monospace">11</text><text x="862" y="347" font-size="12" fill="#5f9e80" font-family="JetBrains Mono, monospace">+</text><text x="878" y="347" font-size="12.5" fill="#e7e9f0" font-family="JetBrains Mono, monospace" xml:space="preserve">}</text></g>
+</g></g>
+<g id="cursor"><g id="cursor-shape"><path d="M0 0v18l5-4.5 3.4 7.6 3-1.4-3.3-7.4H15z" fill="#fff" stroke="#111" stroke-width="1.2" stroke-linejoin="round"/></g></g>
+</g></svg>
+        </div>
+        <figcaption class="replica-bar">
+          <ol class="replica-steps">
+            <li><button type="button" data-step="0">Type a request</button></li>
+            <li><button type="button" data-step="1">Choose an agent</button></li>
+            <li><button type="button" data-step="2">Agent runs tools</button></li>
+            <li><button type="button" data-step="3">Review and apply</button></li>
+          </ol>
+          <button id="replica-pause" class="text-btn" type="button">Pause</button>
+        </figcaption>
+        <p class="replica-note">An animated illustration of the AI assistant workflow I build: agent selection, tool calls, sub-agents and code review.</p>
+      </figure>
+    </section>
+
+    <!-- ABOUT AND STRENGTHS -->
+    <section id="about" class="section section-line">
+      <div class="wrap">
+        <div class="about">
+          <h2>About</h2>
+          <div>
+            <p>At WaveMaker, I independently designed and built the AI Assistant frontend from scratch, owning its architecture, implementation, and integration into Studio. My responsibilities included component and service architecture, state and session management, real-time communication, event processing, and connection recovery.</p>
+            <p>I also contribute to the Python-based AI backend, working with LangGraph, AG-UI, and multi-agent workflows. My strength lies in quickly understanding complex architectures, tracing workflows across system boundaries, and translating that understanding into reliable engineering solutions.</p>
+          </div>
+        </div>
+        <h2 class="strengths-title">Engineering strengths</h2>
+        <div class="strengths">
+          <article><h3>Architecture Ownership</h3><p>Independently design and own complete feature modules, from architecture and implementation through product integration.</p></article>
+          <article><h3>Architectural Adaptability</h3><p>Quickly understand unfamiliar codebases, existing system designs, and complex workflows.</p></article>
+          <article><h3>Problem Analysis &amp; Execution</h3><p>Break down complex problems, identify dependencies and edge cases, and implement effective solutions.</p></article>
+          <article><h3>Cross-Stack Engineering</h3><p>Understand interactions between frontend, backend services, APIs, and infrastructure to troubleshoot and implement changes across system boundaries.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <div class="job">
+          <div class="job-side">
+            <h3>WaveMaker</h3>
+            <p class="tenure">2+ years</p>
+            <p class="muted">Enterprise low-code platform for building and modifying applications in the browser.</p>
+            <ol class="roles">
+              <li><strong>Development Engineer</strong><span>November 2026 – Present</span></li>
+              <li><strong>Associate Software Engineer</strong><span>October 2024 – October 2026</span></li>
+              <li><strong>Software Engineering Intern</strong><span>July 2024 – September 2024</span></li>
+            </ol>
+          </div>
+          <div class="job-main">
+            <h4>AI Assistant: Frontend Architecture &amp; End-to-End Ownership</h4>
+            <p class="job-intro">Independently designed and implemented the complete AI Assistant frontend architecture from scratch, taking ownership of component design, service architecture, state management, session lifecycle, WebSocket communication, event processing, and recovery workflows.</p>
+            <div class="work">
+              <section><h5>Real-Time Agent Communication</h5>
+              <ul class="plain-list">
+                <li>Designed and implemented frontend integration for the AG-UI protocol over WebSockets, enabling real-time streaming of agent messages, tool executions, intermediate activity, and nested sub-agent interactions.</li>
+                <li>Built a session-aware architecture supporting multiple concurrent conversations and background agent execution.</li>
+                <li>Engineered connection recovery using exponential backoff, shared network monitoring, and agent reattachment, allowing conversations to recover from temporary network interruptions without unnecessarily terminating backend execution.</li>
+              </ul></section>
+              <section><h5>AI-Assisted Code Review</h5>
+              <ul class="plain-list">
+                <li>Developed a human-in-the-loop review workflow for AI-generated code using Monaco Editor and diff views.</li>
+                <li>Implemented change acceptance, rejection, checkpoint restoration, and merge-conflict handling.</li>
+                <li>Built workflows for reviewing and synchronizing AI-generated changes with the Studio development environment.</li>
+              </ul></section>
+              <section><h5>Conversation &amp; Context Management</h5>
+              <ul class="plain-list">
+                <li>Implemented file mentions, slash commands, image and file uploads, and contextual input workflows.</li>
+                <li>Built context-usage visualization and conversation compaction interfaces.</li>
+                <li>Developed support for long-running tasks, including stop, edit and resend, session export, and desktop notifications.</li>
+              </ul></section>
+              <section><h5>Platform Engineering</h5>
+              <ul class="plain-list">
+                <li>Integrated AI Assistant capabilities across Studio, Angular runtime, application generation, and build infrastructure.</li>
+                <li>Diagnosed and resolved cross-layer issues spanning runtime, widgets, security, and deployment across multiple repositories.</li>
+                <li>Implemented configurable ESLint inspection, including a build target that fails on lint errors.</li>
+                <li>Resolved Angular 22 upgrade regressions involving change detection, dynamic rendering, and deployment.</li>
+              </ul></section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AGENT BACKEND -->
+    <section id="agents" class="section section-tint">
+      <div class="wrap">
+        <h2>AI engineering</h2>
+        <p class="section-intro">Contribute to the Python-based agent infrastructure powering the AI Assistant, with an understanding of its architecture, agent lifecycle, communication protocols, and end-to-end workflows.</p>
+        <div class="feature">
+          <div>
+            <h3>Agent Framework &amp; AG-UI Integration</h3>
+            <ul class="plain-list">
+              <li>Worked on integrating LangGraph-based agents with the AG-UI protocol.</li>
+              <li>Worked with structured agent events, WebSocket streaming, and conversation event persistence.</li>
+            </ul>
+          </div>
+          <div class="events">
+            <p>AG-UI events in a typical run</p>
+            <ol>
+              <li>RUN_STARTED</li>
+              <li>TOOL_CALL_START</li>
+              <li>TOOL_CALL_RESULT</li>
+              <li>TEXT_MESSAGE_CONTENT</li>
+              <li>RUN_FINISHED</li>
+            </ol>
+          </div>
+        </div>
+        <div class="topics">
+          <article><h3>Multi-Agent Orchestration</h3><p>Contributed to workflows where a primary agent delegates tasks to specialized sub-agents.</p><p>Worked with isolated agent threads, checkpoint-based continuation, and branching workflows.</p></article>
+          <article><h3>Secret Protection &amp; Redaction</h3><p>Worked on bidirectional secret redaction to prevent sensitive credentials from reaching language models while restoring original values for authorized tool execution and streamed responses.</p></article>
+          <article><h3>Context Window Management</h3><p>Contributed to context compaction mechanisms through summarization, stale tool-result management, and prompt caching.</p></article>
+        </div>
+        <p class="section-note"><strong>Technologies:</strong> Python, LangGraph, AG-UI, PostgreSQL, WebSockets, Agent Orchestration.</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS: copy one <article class="project"> block to add another, e.g. python-backend-learning. -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <h2>Selected projects</h2>
+        <article class="project">
+          <div>
+            <h3>User Management System</h3>
+            <p>A full-stack user management application implemented in two versions to explore backend engineering from core Java fundamentals to modern Spring-based architecture.</p>
+            <h4>Core Java Implementation</h4>
+            <ul class="plain-list">
+              <li>Built using Java Servlets and JDBC.</li>
+              <li>Implemented HTTP request handling, session management, and database persistence.</li>
+            </ul>
+            <h4>Spring Boot Implementation</h4>
+            <ul class="plain-list">
+              <li>Reimplemented using Spring Boot, Spring Security, JPA, and Hibernate.</li>
+              <li>Introduced layered architecture with controllers, services, and repositories.</li>
+            </ul>
+            <h4>Engineering Highlights</h4>
+            <ul class="plain-list">
+              <li>Session-based authentication and authorization.</li>
+              <li>Role-based access control and CSRF protection.</li>
+              <li>Database connection pooling and transaction management.</li>
+              <li>Schema versioning and migrations using Flyway.</li>
+              <li>Optimistic locking for concurrent data updates.</li>
+            </ul>
+            <p class="stack">Java, Spring Boot, Spring Security, Hibernate, JDBC, MySQL</p>
+            <a class="link" href="https://github.com/D-pavan/java-backend-learning" target="_blank" rel="noopener">View source code</a>
+          </div>
+          <img src="https://raw.githubusercontent.com/D-pavan/java-backend-learning/HEAD/user-management/01-servlet-jdbc/assets/dashboard_admin.png" alt="Admin dashboard of the user management app" loading="lazy">
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-tint">
+      <div class="wrap">
+        <h2>Technical expertise</h2>
+        <dl class="skills">
+          <div><dt>Frontend Engineering</dt><dd>Angular, TypeScript, JavaScript, RxJS, HTML, CSS, Less, Monaco Editor</dd></div>
+          <div><dt>AI &amp; Agent Engineering</dt><dd>Python, LangGraph, LangChain, AG-UI Protocol, Agent Orchestration, WebSocket Streaming, Context Management, Human-in-the-Loop Workflows</dd></div>
+          <div><dt>Backend Engineering</dt><dd>Java, Spring Boot, Spring Security, Hibernate, JPA, REST APIs, FastAPI, SQLAlchemy</dd></div>
+          <div><dt>Databases &amp; Infrastructure</dt><dd>PostgreSQL, MySQL, Redis, JDBC, Database Transactions, Connection Pooling, Flyway</dd></div>
+          <div><dt>Engineering Tools</dt><dd>Git, GitLab, Node.js, Jest, ESLint, Webpack</dd></div>
+          <div><dt>System Design</dt><dd>Microservices Architecture, API Gateway, Service Discovery, Load Balancing, Circuit Breakers, Rate Limiting, Distributed Systems Fundamentals</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- PROBLEM SOLVING AND EDUCATION -->
+    <section class="section">
+      <div class="wrap two-col">
+        <div>
+          <h2>Problem solving</h2>
+          <ul class="facts">
+            <li><a class="link" href="https://leetcode.com/u/_pavan_23/" target="_blank" rel="noopener">LeetCode</a><span>404 problems solved.</span><span>Strong problem-solving experience in graphs, trees, and data structures and algorithms.</span></li>
+            <li><a class="link" href="https://www.hackerrank.com/profile/dussapavan200" target="_blank" rel="noopener">HackerRank</a><span>Java Certification.</span><span>Problem Solving Certification.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Education</h2>
+          <ul class="facts">
+            <li><strong>Bachelor of Technology, Computer Science and Engineering</strong><span>CVR College of Engineering, 2020 – 2024</span><span>CGPA: 8.5 / 10</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="wrap">
+        <h2>Let's connect</h2>
+        <p>Interested in building complex software systems, AI-powered developer experiences, and reliable backend applications.</p>
+        <a class="contact-mail" href="mailto:dussapavan200@gmail.com">dussapavan200@gmail.com</a>
+        <p class="contact-links">
+          <button id="copy-email" class="text-btn" type="button">Copy email</button>
+          <a class="link" href="https://www.linkedin.com/in/pavandussa/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="link" href="https://github.com/D-pavan" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
